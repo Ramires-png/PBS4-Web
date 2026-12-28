@@ -12,17 +12,13 @@
 <body>
     <div id="game"></div>
     <script>
-        const cdn = "https://emulatorjs.org" + "/stable/data/";
-        window.EJS_player = "#game";
-        window.EJS_core = "gba";
-        window.EJS_startOnLoaded = true;
-        window.EJS_threads = false;
-        window.EJS_pathtodata = cdn;
-        window.EJS_gameUrl = "https://huggingface.co/333ac/PBS4-Web/resolve/main/bs4.gba?download=true";
-
-        const loader = document.createElement("script");
-        loader.src = cdn + "loader.js";
-        document.body.appendChild(loader);
+        EJS_player = "#game";
+        EJS_core = "gba";
+        EJS_startOnLoaded = true;
+        EJS_threads = false;
+        EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+        EJS_gameUrl = "https://huggingface.co/333ac/PBS4-Web/resolve/main/bs4.gba?download=true";
     </script>
+    <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
 </body>
 </html>
